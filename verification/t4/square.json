@@ -1,0 +1,125 @@
+{
+  "odom_rate_hz": 49.96768597571346,
+  "tf_rate_hz": 34.490969080580975,
+  "paired_odom_tf": 2029,
+  "pose_mismatches": 0,
+  "invalid_messages": 0,
+  "mean_rpe": 0.01163397272539668,
+  "segments": [
+    {
+      "from_s": 10.042,
+      "to_s": 14.592,
+      "path_m": 1.0013098734465924,
+      "relative_error": 0.00739536112209279
+    },
+    {
+      "from_s": 14.592,
+      "to_s": 19.892,
+      "path_m": 1.004601169065228,
+      "relative_error": 0.013942956817371632
+    },
+    {
+      "from_s": 19.892,
+      "to_s": 24.742,
+      "path_m": 1.0046469015920512,
+      "relative_error": 0.010325671364390759
+    },
+    {
+      "from_s": 24.742,
+      "to_s": 29.142,
+      "path_m": 1.0094531213360651,
+      "relative_error": 0.013816723287227542
+    },
+    {
+      "from_s": 29.142,
+      "to_s": 35.042,
+      "path_m": 1.0042561789629512,
+      "relative_error": 0.00941807455302095
+    },
+    {
+      "from_s": 35.042,
+      "to_s": 39.242,
+      "path_m": 1.0030921292436052,
+      "relative_error": 0.006899494268138427
+    },
+    {
+      "from_s": 39.242,
+      "to_s": 45.792,
+      "path_m": 1.0135302842804834,
+      "relative_error": 0.0178034166717711
+    },
+    {
+      "from_s": 45.792,
+      "to_s": 49.542,
+      "path_m": 1.0060172472732303,
+      "relative_error": 0.013470083719160239
+    }
+  ],
+  "drift_position_m": 0.002315555407528528,
+  "drift_angle_deg": 0.03266720790284798,
+  "rpe_path_definition": "3D ground-truth accumulated arc length, approximately 1 meter per segment",
+  "rpe_alignment": "single initial 3D rotation, vector displacement error per actual path segment",
+  "truth_drift_position_m": 0.0023854148786639708,
+  "drift_seconds": 10,
+  "local_score": 20,
+  "score_components": {
+    "publication": 3,
+    "rpe_50": 5,
+    "rpe_20": 6,
+    "drift": 6
+  },
+  "scenario": "Gazebo Classic highlevel, lockstep, independent participant container",
+  "side_m": 1.0,
+  "sides": 4,
+  "phases": [
+    {
+      "phase": "straight",
+      "side": 1,
+      "start_s": 10.04,
+      "end_s": 15.79
+    },
+    {
+      "phase": "turn",
+      "side": 1,
+      "start_s": 15.79,
+      "end_s": 21.685
+    },
+    {
+      "phase": "straight",
+      "side": 2,
+      "start_s": 21.685,
+      "end_s": 27.34
+    },
+    {
+      "phase": "turn",
+      "side": 2,
+      "start_s": 27.34,
+      "end_s": 33.285
+    },
+    {
+      "phase": "straight",
+      "side": 3,
+      "start_s": 33.285,
+      "end_s": 38.89
+    },
+    {
+      "phase": "turn",
+      "side": 3,
+      "start_s": 38.89,
+      "end_s": 44.49
+    },
+    {
+      "phase": "straight",
+      "side": 4,
+      "start_s": 44.49,
+      "end_s": 50.49
+    },
+    {
+      "phase": "turn",
+      "side": 4,
+      "start_s": 50.49,
+      "end_s": 55.74
+    }
+  ],
+  "note": "Local measurement, official grading remains with organizers"
+}

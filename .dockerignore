@@ -10,4 +10,6 @@
 !t3/policy.py
 !t3/ping.json
 !t3/weights.json
+!t4/*.py
+!t4/ping.json
 **/__pycache__/

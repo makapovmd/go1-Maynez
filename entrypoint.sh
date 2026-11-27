@@ -3,7 +3,7 @@ set -e
 
 case "$*" in
     ping)
-        cat /opt/go1/t3/ping.json
+        cat /opt/go1/t4/ping.json
         ;;
     T2)
         source /opt/ros/humble/setup.bash
@@ -17,8 +17,12 @@ case "$*" in
         export PYTHONPATH="/opt/go1:/opt/go1/python${PYTHONPATH:+:$PYTHONPATH}"
         exec python3 /opt/go1/t3/walking_node.py --ros-args -p use_sim_time:=true
         ;;
+    T4)
+        source /opt/ros/humble/setup.bash
+        exec python3 /opt/go1/t4/odometry_node.py --ros-args -p use_sim_time:=true
+        ;;
     *)
-        printf '%s\n' 'Usage: /entrypoint.sh ping|T2|T3' >&2
+        printf '%s\n' 'Usage: /entrypoint.sh ping|T2|T3|T4' >&2
         exit 2
         ;;
 esac

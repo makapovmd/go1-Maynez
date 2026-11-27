@@ -4,3 +4,4 @@
 /t3/weights.json -text
 /training/**/*.json -text
 /training/**/*.jsonl -text
+/verification/t4/*.json -text

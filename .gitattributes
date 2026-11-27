@@ -1,3 +1,6 @@
 * text=auto
 /entrypoint.sh text eol=lf
 *.stl binary
+/t3/weights.json -text
+/training/**/*.json -text
+/training/**/*.jsonl -text

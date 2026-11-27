@@ -3,7 +3,7 @@ set -e
 
 case "$*" in
     ping)
-        printf '%s\n' '{"protocol_version":"1.0","supported_tasks":["T2"],"self_trained_rl":false,"preferred_speed_mps":null}'
+        cat /opt/go1/t3/ping.json
         ;;
     T2)
         source /opt/ros/humble/setup.bash
@@ -11,8 +11,14 @@ case "$*" in
         export PYTHONPATH="/opt/go1/python${PYTHONPATH:+:$PYTHONPATH}"
         exec python3 /opt/go1/safety_node.py --ros-args -p use_sim_time:=true
         ;;
+    T3)
+        source /opt/ros/humble/setup.bash
+        source /opt/unitree/local_setup.sh
+        export PYTHONPATH="/opt/go1:/opt/go1/python${PYTHONPATH:+:$PYTHONPATH}"
+        exec python3 /opt/go1/t3/walking_node.py --ros-args -p use_sim_time:=true
+        ;;
     *)
-        printf '%s\n' 'Usage: /entrypoint.sh ping|T2' >&2
+        printf '%s\n' 'Usage: /entrypoint.sh ping|T2|T3' >&2
         exit 2
         ;;
 esac

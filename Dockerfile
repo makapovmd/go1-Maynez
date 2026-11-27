@@ -34,6 +34,7 @@ COPY --from=build /opt/unitree /opt/unitree
 COPY --from=build /opt/go1/python /opt/go1/python
 COPY models/go1 /opt/go1/model
 COPY t2/ /opt/go1/
+COPY t3/ /opt/go1/t3/
 COPY vendor/unitree_go/LICENSE /opt/go1/LICENSE.unitree_ros2
 COPY vendor/LICENSE.simulator /opt/go1/LICENSE.simulator
 

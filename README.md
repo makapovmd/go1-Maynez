@@ -1,20 +1,20 @@
 # Go1 MIREA
 
-Контейнер для заданий T1 и T2 хакатона РТУ МИРЭА по Unitree Go1. Образ использует Ubuntu 22.04, ROS 2 Humble, Cyclone DDS и MuJoCo 3.3.7.
+Контейнер для заданий T1, T2 и T3 хакатона РТУ МИРЭА по Unitree Go1. Образ использует Ubuntu 22.04, ROS 2 Humble, Cyclone DDS и MuJoCo 3.3.7.
 
 ## Сборка и проверка
 
 Из папки с Dockerfile выполните:
 
 ```sh
-docker buildx build --platform linux/amd64 --load -t go1-t2:local .
-docker run --rm --pull never --network none --entrypoint /entrypoint.sh go1-t2:local ping
+docker buildx build --platform linux/amd64 --load -t go1-t3:local .
+docker run --rm --pull never --network none --entrypoint /entrypoint.sh go1-t3:local ping
 ```
 
 Для сборки нужен интернет. Контейнер запускается без доступа к сети и GPU. Команда `ping` завершится с кодом 0 и выведет один JSON-объект:
 
 ```json
-{"protocol_version":"1.0","supported_tasks":["T2"],"self_trained_rl":false,"preferred_speed_mps":null}
+{"protocol_version":"1.0","supported_tasks":["T2","T3"],"self_trained_rl":true,"preferred_speed_mps":0.4}
 ```
 
 ## T2
@@ -24,7 +24,13 @@ docker run --rm --pull never --network none --entrypoint /entrypoint.sh go1-t2:l
 Из корня публичного симулятора на Linux:
 
 ```sh
-python3 run_local.py --task T2 --headless --sim-image registry.cookcloud.ru/go1-hackathon-remote-stage/go1-sim:v1.0 --participant-image go1-t2:local
+python3 run_local.py --task T2 --headless --sim-image registry.cookcloud.ru/go1-hackathon-remote-stage/go1-sim:v1.0 --participant-image go1-t3:local
 ```
+
+## T3
+
+`/entrypoint.sh T3` запускает политику и узел безопасности T2. Политика читает `/cmd_vel` и `/lowstate`, рассчитывает целевые положения суставов и публикует их в `/lowcmd_bare`. Команды в `/lowcmd` отправляет Safety Block. Заявленная скорость — 0,40 м/с.
+
+У политики 12 параметров, обученных методом эволюционной стратегии по награде в MuJoCo. Рысь сочетается со стабилизацией курса, крена и тангажа по IMU. Конфигурации, веса, журналы и результаты лежат в [training](training/README.md).
 
 Модель Go1, таблица пар и перечень зависимостей взяты из публичного симулятора. Сообщения `unitree_go` совпадают с версией, которую использует симулятор. [Симулятор и модель](https://github.com/Urika000/go1-simulator-public/tree/3473f086fd8a111592b4b9d822500c79f20c811a) · [Unitree ROS 2](https://github.com/unitreerobotics/unitree_ros2/tree/668d1ec5a05d1c38d3306bdca7d59f2ba3581a88)

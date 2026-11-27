@@ -6,4 +6,8 @@
 !vendor/LICENSE.simulator
 !models/go1/**
 !t2/*.py
+!t3/walking_node.py
+!t3/policy.py
+!t3/ping.json
+!t3/weights.json
 **/__pycache__/

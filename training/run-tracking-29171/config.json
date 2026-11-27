@@ -1,0 +1,74 @@
+{
+  "algorithm": "population evolution strategy with elitism and reward-ranked updates",
+  "rng_seed": 29171,
+  "generations": 8,
+  "population": 16,
+  "rollout_seconds_after_warmup": 7.5,
+  "warmup_seconds": 1.5,
+  "command_speed_mps": 0.4,
+  "control_period_seconds": 0.01,
+  "mujoco": "3.3.7",
+  "numpy": "1.26.4",
+  "domain_randomization": {
+    "ground_friction_scale": [
+      0.8,
+      1.2
+    ],
+    "mass_scale": [
+      0.96,
+      1.04
+    ],
+    "initial_joint_noise_rad": 0.018,
+    "initial_root_velocity_noise": 0.08
+  },
+  "training_collision_guard": true,
+  "evaluation_collision_guard": true,
+  "reward_profile": "tracking",
+  "reward": "min(forward distance, commanded distance) - 0.9*abs(distance error) - 0.75*abs(lateral distance) - 3*mean(abs(roll)+abs(pitch)) - 8*mean(squared forward-speed error) - 4*fall - 0.02*guard_rejections",
+  "initial_weights_sha256": "1642048781bea5fa450a1c75e5a55674c6e6725333a8b9b6d4a88ec21046e61e",
+  "model_xml_sha256": "758e7454de6ed08707f6e79c3964c521ed03b0c251403a9720d6097ffd2282ac",
+  "initial_parameters": [
+    1.9734947733790276,
+    0.0750492165168458,
+    1.6016816342556757,
+    0.54745831661975,
+    0.03,
+    0.1073775910949771,
+    -0.024477320692229725,
+    0.007793918382540437,
+    0.2697150626129624,
+    0.09846599615683392,
+    -0.011340899149719794,
+    0.24249843742503568
+  ],
+  "kp": 100.0,
+  "kd": 1.4,
+  "parameter_min": [
+    0.5,
+    0.02,
+    1.4,
+    0.51,
+    0.03,
+    0.03,
+    -0.055,
+    0.0,
+    0.0,
+    0.0,
+    -0.025,
+    0.235
+  ],
+  "parameter_max": [
+    2.0,
+    0.12,
+    3.5,
+    0.76,
+    0.23,
+    0.23,
+    0.055,
+    0.045,
+    0.7,
+    0.15,
+    0.025,
+    0.295
+  ]
+}

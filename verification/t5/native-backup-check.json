@@ -1,0 +1,26 @@
+{
+  "run_name": "course-backup15-v5",
+  "candidate_image_id": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "scope": "Read-only syntax, source match and native plugin startup/load evidence only. No BackUp maneuver or full T5 score is claimed.",
+  "yaml_valid": true,
+  "xml_valid": true,
+  "controller_goal_checker": {
+    "plugin": "nav2_controller::SimpleGoalChecker",
+    "xy_goal_tolerance": 0.22,
+    "yaw_goal_tolerance": 0.2,
+    "stateful": true
+  },
+  "backup_behavior_plugin": "nav2_behaviors/BackUp",
+  "backup_bt_library": "nav2_back_up_action_bt_node",
+  "backup_bt_ports": {
+    "backup_dist": "0.15",
+    "backup_speed": "0.05",
+    "time_allowance": "5.0"
+  },
+  "startup_log_lines": [
+    "[behavior_server-5] [INFO] [1795981955.206879914] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp",
+    "[behavior_server-5] [INFO] [1795981955.220828445] [behavior_server]: Configuring backup",
+    "[behavior_server-5] [INFO] [1795981968.679519944] [behavior_server]: Activating backup",
+    "[lifecycle_manager-7] [INFO] [1795981968.982345933] [lifecycle_manager_navigation]: \u001b[34m\u001b[1mManaged nodes are active\u001b[0m\u001b[0m"
+  ]
+}

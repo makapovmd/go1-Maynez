@@ -23,8 +23,12 @@ FROM ${ROS_BASE}
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        python3-numpy python3-scipy python3-zipp ros-humble-rmw-cyclonedds-cpp \
+        python3-numpy python3-scipy python3-opencv python3-zipp ros-humble-rmw-cyclonedds-cpp \
         ros-humble-rosidl-default-runtime ros-humble-tf2-ros-py \
+        ros-humble-nav2-controller ros-humble-nav2-planner \
+        ros-humble-nav2-bt-navigator ros-humble-nav2-behaviors \
+        ros-humble-nav2-lifecycle-manager ros-humble-nav2-navfn-planner \
+        ros-humble-nav2-regulated-pure-pursuit-controller ros-humble-launch-ros \
     && rm -rf /var/lib/apt/lists/* \
     && groupadd --gid 10001 participant \
     && useradd --uid 10001 --gid 10001 --create-home --no-log-init participant
@@ -36,6 +40,7 @@ COPY models/go1 /opt/go1/model
 COPY t2/ /opt/go1/
 COPY t3/ /opt/go1/t3/
 COPY t4/ /opt/go1/t4/
+COPY t5/ /opt/go1/t5/
 COPY vendor/unitree_go/LICENSE /opt/go1/LICENSE.unitree_ros2
 COPY vendor/LICENSE.simulator /opt/go1/LICENSE.simulator
 

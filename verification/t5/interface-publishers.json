@@ -1,0 +1,58 @@
+{
+  "run_name": "course-backup15-v5",
+  "read_only": true,
+  "measurement": "rclpy get_publishers_info_by_topic after discovery",
+  "participant_image_id": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "publishers": {
+    "/cmd_vel": [
+      {
+        "node": "controller_server",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/Twist"
+      },
+      {
+        "node": "behavior_server",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/Twist"
+      },
+      {
+        "node": "behavior_server",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/Twist"
+      }
+    ],
+    "/body_pose": [
+      {
+        "node": "go1_walking_posture",
+        "namespace": "/",
+        "type": "geometry_msgs/msg/Pose"
+      }
+    ],
+    "/odom": [
+      {
+        "node": "go1_sensor_odometry",
+        "namespace": "/",
+        "type": "nav_msgs/msg/Odometry"
+      }
+    ],
+    "/map": [
+      {
+        "node": "go1_online_map",
+        "namespace": "/",
+        "type": "nav_msgs/msg/OccupancyGrid"
+      }
+    ],
+    "/aruco/detections": [
+      {
+        "node": "go1_aruco_observer",
+        "namespace": "/",
+        "type": "std_msgs/msg/String"
+      }
+    ]
+  },
+  "candidate_image_id": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "scope": "Fresh v5 preflight/interface evidence for backup15. No completed mission or T5 score is claimed.",
+  "partial": true,
+  "score_eligible": false,
+  "local_score": null
+}

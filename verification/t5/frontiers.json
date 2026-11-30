@@ -1,0 +1,5 @@
+{
+  "unseen_goal_frontier": true,
+  "reachable_final_goal": true,
+  "blocked_goal_not_selected": true
+}

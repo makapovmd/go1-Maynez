@@ -1,0 +1,17 @@
+{
+  "repository": "registry.cookcloud.ru/mayonez/mayonez",
+  "tag": "t5-candidate-3da6624a",
+  "digest": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "local_image": "go1-t5:backup15",
+  "local_image_id": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "publication_transport": "docker buildx --push",
+  "independent_digest_check": "native crane v0.22.1",
+  "same_manifest_as_frozen_image": true,
+  "rootfs_diff_ids_equal": true,
+  "platform": "linux/amd64",
+  "user": "10001:10001",
+  "verified_at_utc": "2026-11-29T19:53:28.168016+00:00",
+  "docker_pull_by_digest_succeeded": true,
+  "pull_platform": "linux/amd64",
+  "scope": "Published backup15 candidate transport/platform check; no full T5 score or source revision label is claimed."
+}

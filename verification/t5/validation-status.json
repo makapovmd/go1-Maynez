@@ -1,0 +1,30 @@
+{
+  "run_name": "course-backup15-v5",
+  "image_digest": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "full_navigation_test_completed": false,
+  "goal_reached_confirmed": false,
+  "collision_free_full_mission_confirmed": false,
+  "score_eligible": false,
+  "local_score": null,
+  "interruption_reason": "Docker was unavailable for one minute during evaluation.",
+  "failure_detected_at_utc": "2026-11-29T20:07:13.5439211Z",
+  "last_contact_heartbeat_sim_s": 39.251,
+  "last_telemetry_sim_s": 39.46,
+  "last_truth_pose": {
+    "stamp_s": 39.417,
+    "x_m": 5.2318385240672125,
+    "y_m": -0.2122973070282513
+  },
+  "saved_checkpoint_sim_s": 30.0,
+  "known_public_marker_count": 19,
+  "independently_verified_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "unverified_reported_ids": [
+    17
+  ],
+  "note": "Partial observations only; no complete T5 score is assigned."
+}

@@ -1,0 +1,62 @@
+{
+  "goal_dispatch_sim_s": 11.165,
+  "contact_first_physics_s": 0.001,
+  "truth_stamp_s": 11.167,
+  "body_height_m": 0.3496217226465307,
+  "navigation_ready": true,
+  "all_five_camera_publishers_ready": true,
+  "all_five_camera_frames_received_before_goal": true,
+  "action_servers": [
+    {
+      "node": "/bt_navigator",
+      "action": "/nav2/navigate_to_pose",
+      "types": [
+        "nav2_msgs/action/NavigateToPose"
+      ]
+    },
+    {
+      "node": "/go1_navigation_supervisor",
+      "action": "/navigate_to_pose",
+      "types": [
+        "nav2_msgs/action/NavigateToPose"
+      ]
+    }
+  ],
+  "camera_images": {
+    "/camera_chin": {
+      "width": 464,
+      "height": 400,
+      "encoding": "rgb8",
+      "frame_id": "camera_optical_chin"
+    },
+    "/camera_left": {
+      "width": 464,
+      "height": 400,
+      "encoding": "rgb8",
+      "frame_id": "camera_optical_left"
+    },
+    "/camera_rearDown": {
+      "width": 464,
+      "height": 400,
+      "encoding": "rgb8",
+      "frame_id": "camera_optical_rearDown"
+    },
+    "/camera_right": {
+      "width": 464,
+      "height": 400,
+      "encoding": "rgb8",
+      "frame_id": "camera_optical_right"
+    },
+    "/camera": {
+      "width": 640,
+      "height": 480,
+      "encoding": "rgb8",
+      "frame_id": "camera_depth_optical_frame"
+    }
+  },
+  "scope": "Fresh v5 preflight/interface evidence for backup15. No completed mission or T5 score is claimed.",
+  "candidate_image_id": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "partial": true,
+  "score_eligible": false,
+  "local_score": null
+}

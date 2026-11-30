@@ -5,3 +5,9 @@
 /training/**/*.json -text
 /training/**/*.jsonl -text
 /verification/t4/*.json -text
+/t5/** text eol=lf
+/verification/t5/** text eol=lf
+/verification/t5/**/*.png binary
+/verification/t5/**/*.so binary
+/verification/t5/**/*.json -text
+/verification/t5/**/*.jsonl -text

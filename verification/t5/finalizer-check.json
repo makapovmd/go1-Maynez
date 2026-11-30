@@ -1,0 +1,90 @@
+{
+  "scope": "Synthetic finalizer policy and raw-contact replay check; no navigation score",
+  "cases_passed": 12,
+  "cases": [
+    {
+      "case": "reached",
+      "expected_local_score": 35,
+      "actual_local_score": 35,
+      "eligible": true,
+      "passed": true
+    },
+    {
+      "case": "timeout_markers",
+      "expected_local_score": 12,
+      "actual_local_score": 12,
+      "eligible": true,
+      "passed": true
+    },
+    {
+      "case": "action_succeeded_short",
+      "expected_local_score": 5,
+      "actual_local_score": 5,
+      "eligible": true,
+      "passed": true
+    },
+    {
+      "case": "action_canceled",
+      "expected_local_score": 0,
+      "actual_local_score": 0,
+      "eligible": true,
+      "passed": true
+    },
+    {
+      "case": "action_aborted_markers",
+      "expected_local_score": 12,
+      "actual_local_score": 12,
+      "eligible": true,
+      "passed": true
+    },
+    {
+      "case": "interrupted_with_good_numbers",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "partial_with_terminal_status",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "incomplete_with_timeout",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "missing_completion",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "unknown_completion",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "reused_simulator",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    },
+    {
+      "case": "external_intervention",
+      "expected_local_score": null,
+      "actual_local_score": null,
+      "eligible": false,
+      "passed": true
+    }
+  ]
+}

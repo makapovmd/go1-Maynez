@@ -1,0 +1,17 @@
+{
+  "opencv": "4.5.4",
+  "generated_marker_cases": 200,
+  "correct_marker_cases": 200,
+  "negative_cases": 13,
+  "false_positive_cases": 0,
+  "padded_rgb_stride_check": true,
+  "consecutive_frame_ids": [
+    [
+      3
+    ],
+    [
+      7
+    ],
+    []
+  ]
+}

@@ -12,4 +12,8 @@
 !t3/weights.json
 !t4/*.py
 !t4/ping.json
+!t5/*.py
+!t5/*.yaml
+!t5/*.xml
+!t5/ping.json
 **/__pycache__/

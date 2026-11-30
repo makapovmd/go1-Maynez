@@ -1,0 +1,15 @@
+{
+  "simulator_digest": [
+    "registry.cookcloud.ru/go1-hackathon-remote-stage/go1-sim@sha256:c79ddbece6cc7d00f114a9a9a09be0bae061ebb35ca722bcbe51bf75fce1b2e3"
+  ],
+  "simulator_image_id": "sha256:c79ddbece6cc7d00f114a9a9a09be0bae061ebb35ca722bcbe51bf75fce1b2e3",
+  "participant_image_id": "sha256:01204dba8f0beff91c9811cc84a482b89c599d0addc12a0fa271c694e565feb3",
+  "participant_architecture": "amd64",
+  "participant_user": "10001:10001",
+  "network_internal": true,
+  "ros_domain": 184,
+  "lockstep": true,
+  "headless": true,
+  "participant_code_sha256": "c10deadbfed811e7c333c023a19958e548de0e2ee53ed65c7c38adbb1f219928",
+  "estimator_code_sha256": "6b3a606dfe7d39911fbcee1b35f00906a3f38a40d90f7b8b32a56439d14c649f"
+}

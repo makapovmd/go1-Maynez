@@ -1,0 +1,22 @@
+/go1_sensor_odometry
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /imu/data: sensor_msgs/msg/Imu
+    /scan: sensor_msgs/msg/LaserScan
+  Publishers:
+    /odom: nav_msgs/msg/Odometry
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+    /tf: tf2_msgs/msg/TFMessage
+  Service Servers:
+    /go1_sensor_odometry/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /go1_sensor_odometry/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /go1_sensor_odometry/get_parameters: rcl_interfaces/srv/GetParameters
+    /go1_sensor_odometry/list_parameters: rcl_interfaces/srv/ListParameters
+    /go1_sensor_odometry/set_parameters: rcl_interfaces/srv/SetParameters
+    /go1_sensor_odometry/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:

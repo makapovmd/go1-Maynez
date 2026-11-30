@@ -1,0 +1,12 @@
+{
+  "image_digest": "sha256:3da6624a58b81f402cd7a5fa984b9bb90c1ed6fae6773295213aff0d28426c7d",
+  "platform": "linux/amd64",
+  "uid": 10001,
+  "offline_ping_exit_code": 0,
+  "offline_ping_wall_seconds": 0.704,
+  "ping_json_objects": 1,
+  "camera_streams_received": 5,
+  "nav2_action_available": true,
+  "full_course_verified": false,
+  "score": null
+}

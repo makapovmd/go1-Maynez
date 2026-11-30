@@ -1,0 +1,15 @@
+{
+  "definition": "horizontal XY accumulated ground truth arc, 3D displacement error after single initial alignment",
+  "segment_count": 7,
+  "total_path_m": 7.234965955223791,
+  "mean_rpe": 0.010546767279771548,
+  "segment_errors": [
+    0.00587828105350499,
+    0.01512304601756132,
+    0.022274426585788994,
+    0.00926956850558987,
+    0.0051481253546218665,
+    0.006678022430198708,
+    0.009455901011135096
+  ]
+}

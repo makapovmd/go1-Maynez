@@ -1,0 +1,254 @@
+{
+  "heldout_seeds": [
+    92011,
+    92012,
+    92013,
+    92014,
+    92015,
+    92016,
+    92017,
+    92018,
+    92019,
+    92020
+  ],
+  "baseline_max_seconds": 25.0,
+  "trained_max_seconds": 90.0,
+  "baseline": [
+    {
+      "reward": -0.7707042753841653,
+      "distance": 3.001531658427904,
+      "lateral": 0.04342168840134425,
+      "tilted": 0.04671400061715732,
+      "tracking": 0.12182718933082146,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.05,
+      "success": true
+    },
+    {
+      "reward": -0.6738716655891227,
+      "distance": 3.00127977072056,
+      "lateral": -0.01889025183244364,
+      "tilted": 0.04143746221506148,
+      "tracking": 0.11687997455263771,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.08,
+      "success": true
+    },
+    {
+      "reward": -0.8350446521356496,
+      "distance": 3.002654257820552,
+      "lateral": 0.08896279382165712,
+      "tilted": 0.04821954744361811,
+      "tracking": 0.12395938530000696,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.04,
+      "success": true
+    },
+    {
+      "reward": -0.8065157992061298,
+      "distance": 3.0051117702389925,
+      "lateral": 0.07186382439945868,
+      "tilted": 0.047633473892956434,
+      "tracking": 0.12288961450157168,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.05,
+      "success": true
+    },
+    {
+      "reward": -0.666138871752441,
+      "distance": 3.0010360672824725,
+      "lateral": -0.008324969073372851,
+      "tilted": 0.04159892142518318,
+      "tracking": 0.1168707400147046,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.08,
+      "success": true
+    },
+    {
+      "reward": -0.680168376429884,
+      "distance": 3.0066813889771247,
+      "lateral": 0.005875582533262702,
+      "tilted": 0.042368845377285,
+      "tracking": 0.11793023791483374,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.08,
+      "success": true
+    },
+    {
+      "reward": -0.7577445627627857,
+      "distance": 3.001199322219565,
+      "lateral": 0.0486509277194858,
+      "tilted": 0.043171293322712245,
+      "tracking": 0.11953288712592834,
+      "fall": false,
+      "rejected": 1,
+      "seconds": 4.0600000000000005,
+      "success": true
+    },
+    {
+      "reward": -0.7937041624029666,
+      "distance": 3.001583398411658,
+      "lateral": 0.06860458961077148,
+      "tilted": 0.04725216220555037,
+      "tracking": 0.12213364687596809,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.05,
+      "success": true
+    },
+    {
+      "reward": -0.6793325393183502,
+      "distance": 3.005699968310823,
+      "lateral": 0.0065221529143420776,
+      "tilted": 0.04250632251736997,
+      "tracking": 0.1178239982000929,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.08,
+      "success": true
+    },
+    {
+      "reward": -0.7677396884122122,
+      "distance": 3.0024323379616655,
+      "lateral": 0.03712292896474098,
+      "tilted": 0.04660727690018101,
+      "tracking": 0.12198581960282683,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 4.05,
+      "success": true
+    }
+  ],
+  "trained": [
+    {
+      "reward": 2.594144488634029,
+      "distance": 3.004202295516455,
+      "lateral": 0.1252570441889576,
+      "tilted": 0.08519190427043194,
+      "tracking": 0.0031193686810185267,
+      "fall": false,
+      "rejected": 1,
+      "seconds": 7.49,
+      "success": true
+    },
+    {
+      "reward": 2.450300641686203,
+      "distance": 3.0002472601705548,
+      "lateral": -0.2004258868228667,
+      "tilted": 0.08881977948149236,
+      "tracking": 0.0033237998845279935,
+      "fall": false,
+      "rejected": 3,
+      "seconds": 7.63,
+      "success": true
+    },
+    {
+      "reward": 2.5370910450584807,
+      "distance": 3.0030666636957086,
+      "lateral": -0.013049249529356668,
+      "tilted": 0.08402671119236177,
+      "tracking": 0.003385235861409826,
+      "fall": false,
+      "rejected": 4,
+      "seconds": 7.38,
+      "success": true
+    },
+    {
+      "reward": 2.595196724613978,
+      "distance": 3.0004688324568902,
+      "lateral": -0.02944294546817061,
+      "tilted": 0.08412692963533434,
+      "tracking": 0.003003882380872731,
+      "fall": false,
+      "rejected": 5,
+      "seconds": 7.5200000000000005,
+      "success": true
+    },
+    {
+      "reward": 2.614461044723452,
+      "distance": 3.0015399716989326,
+      "lateral": -0.010818598465494905,
+      "tilted": 0.08795642947412195,
+      "tracking": 0.0027602080291291293,
+      "fall": false,
+      "rejected": 4,
+      "seconds": 7.54,
+      "success": true
+    },
+    {
+      "reward": 2.5411463511345302,
+      "distance": 3.0029062935592523,
+      "lateral": 0.15588435670535022,
+      "tilted": 0.08570322864931673,
+      "tracking": 0.0028940816438857214,
+      "fall": false,
+      "rejected": 3,
+      "seconds": 7.5200000000000005,
+      "success": true
+    },
+    {
+      "reward": 2.6625873665294533,
+      "distance": 3.0008282849017776,
+      "lateral": -0.06497503612806033,
+      "tilted": 0.08544845760261657,
+      "tracking": 0.0028887156100035807,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 7.53,
+      "success": true
+    },
+    {
+      "reward": 2.6387801849729375,
+      "distance": 3.0025248582035053,
+      "lateral": -0.03739370751914249,
+      "tilted": 0.0857796698176337,
+      "tracking": 0.0034953940689563174,
+      "fall": false,
+      "rejected": 0,
+      "seconds": 7.44,
+      "success": true
+    },
+    {
+      "reward": 2.533606187477399,
+      "distance": 3.002016584536651,
+      "lateral": -0.08410540098067151,
+      "tilted": 0.08669090512444154,
+      "tracking": 0.0036841946291761383,
+      "fall": false,
+      "rejected": 3,
+      "seconds": 7.66,
+      "success": true
+    },
+    {
+      "reward": 2.4391488182913066,
+      "distance": 3.003141759381187,
+      "lateral": -0.06495667450916423,
+      "tilted": 0.08745285913758043,
+      "tracking": 0.0030684393713763165,
+      "fall": false,
+      "rejected": 2,
+      "seconds": 7.26,
+      "success": true
+    }
+  ],
+  "reference_model_no_randomization": {
+    "reward": 2.519257320992149,
+    "distance": 3.003997729903312,
+    "lateral": 0.08761903296784025,
+    "tilted": 0.08508494127524766,
+    "tracking": 0.002771952942905993,
+    "fall": false,
+    "rejected": 1,
+    "seconds": 7.3500000000000005,
+    "success": true
+  },
+  "baseline_successes": 10,
+  "trained_successes": 10,
+  "elapsed_wall_seconds": 58.14926419999938
+}

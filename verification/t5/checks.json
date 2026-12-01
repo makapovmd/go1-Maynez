@@ -1,0 +1,11 @@
+{
+  "image_digest": "sha256:278dd212a18ddfd7c65ae5126176da11680fef906d83451b486d518eea6abd47",
+  "platform": "linux/amd64",
+  "uid": 10001,
+  "offline_ping_exit_code": 0,
+  "offline_ping_wall_seconds": 0.875,
+  "ping_json_objects": 1,
+  "nav2_action_available": true,
+  "full_course_verified": false,
+  "score": null
+}
